@@ -1,0 +1,42 @@
+{
+  "dataset": "Brazilian E-Commerce Public Dataset by Olist",
+  "orders": {
+    "input_rows": 99441,
+    "duplicate_order_ids_removed": 0,
+    "invalid_purchase_dates_removed": 0,
+    "negative_delivery_intervals_removed": 0,
+    "output_rows": 99441,
+    "missing_values_by_column": {
+      "order_id": 0,
+      "customer_id": 0,
+      "order_status": 0,
+      "order_purchase_timestamp": 0,
+      "order_approved_at": 160,
+      "order_delivered_carrier_date": 1783,
+      "order_delivered_customer_date": 2965,
+      "order_estimated_delivery_date": 0,
+      "delivery_days": 2965,
+      "delivery_delay_days": 2965
+    }
+  },
+  "order_items": {
+    "input_rows": 112650,
+    "exact_duplicates_removed": 0,
+    "negative_price_set_missing": 0,
+    "negative_freight_value_set_missing": 0,
+    "output_rows": 112650,
+    "missing_values_by_column": {
+      "order_id": 0,
+      "order_item_id": 0,
+      "product_id": 0,
+      "seller_id": 0,
+      "shipping_limit_date": 0,
+      "price": 0,
+      "freight_value": 0
+    }
+  },
+  "cleaned_order_count": 99441,
+  "delivered_order_count": 96478,
+  "mean_delivery_days": 12.558702304032053,
+  "late_delivery_count": 7827
+}
