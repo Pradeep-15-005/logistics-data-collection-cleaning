@@ -1,5 +1,8 @@
-# Raw and processed datasets
+
+# Original dataset
 data/raw/
+
+# Generated CSV datasets
 data/processed/*.csv
 
 # Python cache
@@ -12,6 +15,3 @@ venv/
 
 # VS Code settings
 .vscode/
-
-# Keep the audit JSON
-!data/processed/cleaning_audit_and_metrics.json

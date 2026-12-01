@@ -1,29 +1,32 @@
 # Logistics Data Collection and Cleaning
 
-A Python-based data collection and cleaning project focused on logistics and e-commerce order data.
+**A Python-based data science project for collecting, preprocessing, cleaning and analyzing logistics and e-commerce order data.**
 
-## Project Overview
+## About the Project
 
-This project uses the Brazilian E-Commerce Public Dataset by Olist to understand data collection, data quality issues, data preprocessing and logistics delivery performance.
+This project focuses on data collection and cleaning strategies in the logistics domain using the Brazilian E-Commerce Public Dataset by Olist.
 
-The project uses Python, Pandas and NumPy to clean order and order-item datasets and generate analysis-ready CSV files.
+The project uses Python, Pandas and NumPy to process order and order-item datasets, identify data quality issues and generate analysis-ready datasets.
 
 ## Objectives
 
-- Collect publicly available logistics-related data.
-- Import datasets using Python.
+- Understand logistics data collection strategies.
+- Import publicly available logistics datasets.
 - Identify missing values and duplicate records.
-- Standardize date and numerical formats.
+- Handle invalid values and standardize date formats.
 - Calculate delivery duration and delivery delays.
-- Generate cleaned datasets and an audit report.
+- Generate cleaned datasets and data quality reports.
 
 ## Technologies Used
 
-- Python 3
-- Pandas
-- NumPy
-- Visual Studio Code
-- Git and GitHub
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| VS Code | Development environment |
+| Git | Version control |
+| GitHub | Project hosting |
 
 ## Dataset
 
@@ -31,67 +34,74 @@ The project uses Python, Pandas and NumPy to clean order and order-item datasets
 
 Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
-The dataset includes order information, delivery timestamps, order items and freight values.
+The dataset contains information about customers, sellers, orders, products, payments, reviews and deliveries.
 
-The dataset is not included in this repository. Download it separately from the source.
+The dataset is not included in this repository. Download it separately from the original source.
 
-## Project Structure
+## Project Workflow
 
-```text
-logistics-data-collection-cleaning/
-├── clean_logistics.py
-├── README.md
-├── .gitignore
-├── reports/
-├── results/
-└── data/
-    ├── raw/
-    └── processed/
-```
+1. Dataset selection and collection.
+2. Dataset import using Python.
+3. Data inspection and quality assessment.
+4. Missing-value analysis.
+5. Duplicate record checking.
+6. Date and numerical value processing.
+7. Delivery duration and delay calculation.
+8. Export cleaned datasets.
+9. Generate an audit and metrics report.
 
-## Installation
+## Data Cleaning Methods
 
-Install Python 3 and the required libraries:
+- Duplicate order ID checking.
+- Exact duplicate order-item record checking.
+- Missing-value identification.
+- Timestamp conversion.
+- Invalid numerical value handling.
+- Delivery duration calculation.
+- Delivery delay calculation.
+- Order-item aggregation.
+
+## Project Execution
+
+### 1. Install dependencies
 
 ```bash
-py -m pip install pandas numpy
+py -m pip install -r requirements.txt
 ```
 
-## How to Run
+### 2. Download the dataset
 
-1. Download and extract the Olist dataset.
-2. Place the CSV files inside `data/raw/`.
-3. Run the following command:
+Download and extract the Olist dataset from Kaggle.
+
+Place the required CSV files inside:
+
+```text
+data/raw/
+```
+
+### 3. Run the Python script
 
 ```bash
 py clean_logistics.py --input-dir data/raw --output-dir data/processed
 ```
 
-## Cleaning Operations
-
-- Duplicate record removal.
-- Missing-value identification.
-- Timestamp standardization.
-- Invalid numerical value handling.
-- Delivery duration calculation.
-- Delivery delay calculation.
-- Order-item aggregation.
-- Order-level dataset generation.
-
 ## Execution Results
 
-Results obtained from the executed cleaning pipeline:
+The following results were obtained from the successful execution of the cleaning script.
 
 | Metric | Result |
 |---|---:|
-| Cleaned orders | 99,441 |
+| Total cleaned orders | 99,441 |
 | Delivered orders | 96,478 |
 | Average delivery duration | 12.56 days |
 | Late deliveries | 7,827 |
 | Duplicate order IDs removed | 0 |
-| Invalid purchase dates removed | 0 |
+| Invalid purchase timestamps removed | 0 |
+| Order-item records | 112,650 |
 
-## Output Files
+The late-delivery count represents orders delivered after their estimated delivery dates, according to the cleaning script.
+
+## Generated Output Files
 
 - `cleaned_logistics_orders.csv`
 - `cleaned_order_items.csv`
@@ -101,15 +111,25 @@ Results obtained from the executed cleaning pipeline:
 
 - Working with real-world datasets.
 - Data collection and preprocessing.
-- Handling missing and duplicate data.
-- Python data manipulation using Pandas.
-- Creating reproducible data-cleaning workflows.
+- Missing-value and duplicate-data analysis.
+- Python programming with Pandas and NumPy.
+- Building reproducible data-cleaning workflows.
 - Understanding logistics delivery performance.
+
+## Future Improvements
+
+- Exploratory Data Analysis (EDA).
+- Delivery performance visualization.
+- Customer and seller performance analysis.
+- Logistics delay prediction using Machine Learning.
+- Interactive Power BI dashboard.
 
 ## Author
 
-B.Tech Computer Science Engineering Student
+**B. Pradeep Kumar**
+
+B.Tech Computer Science Engineering
 
 ## Acknowledgement
 
-Dataset provided by Olist through Kaggle. Refer to the original dataset page for its CC BY-NC-SA 4.0 license and attribution requirements.
+Dataset provided by Olist through Kaggle. Dataset attribution and usage are subject to its original CC BY-NC-SA 4.0 license.
