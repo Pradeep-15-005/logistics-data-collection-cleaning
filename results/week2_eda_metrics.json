@@ -1,0 +1,89 @@
+{
+    "orders_rows": 99441,
+    "orders_columns_in_source": 13,
+    "order_items_rows": 112650,
+    "order_items_columns": 7,
+    "order_status_counts": {
+        "delivered": 96478,
+        "shipped": 1107,
+        "canceled": 625,
+        "unavailable": 609,
+        "invoiced": 314,
+        "processing": 301,
+        "created": 5,
+        "approved": 2
+    },
+    "delivered_orders": 96478,
+    "valid_delivered_orders_for_duration_analysis": 96470,
+    "mean_delivery_days": 12.558,
+    "median_delivery_days": 10.217,
+    "late_deliveries": 7826,
+    "late_delivery_rate_percent": 8.112,
+    "mean_total_freight_value_per_delivered_order": 22.79,
+    "median_total_freight_value_per_delivered_order": 17.17,
+    "purchase_date_start": "2016-09-04 21:15:19+00:00",
+    "purchase_date_end": "2018-10-17 17:30:18+00:00",
+    "orders_missing_values": {
+        "order_id": 0,
+        "customer_id": 0,
+        "order_status": 0,
+        "order_purchase_timestamp": 0,
+        "order_approved_at": 160,
+        "order_delivered_carrier_date": 1783,
+        "order_delivered_customer_date": 2965,
+        "order_estimated_delivery_date": 0,
+        "delivery_days": 2965,
+        "delivery_delay_days": 2965,
+        "item_count": 775,
+        "total_item_price": 775,
+        "total_freight_value": 775
+    },
+    "order_items_missing_values": {
+        "order_id": 0,
+        "order_item_id": 0,
+        "product_id": 0,
+        "seller_id": 0,
+        "shipping_limit_date": 0,
+        "price": 0,
+        "freight_value": 0
+    },
+    "duplicate_order_ids": 0,
+    "exact_duplicate_order_item_rows": 0,
+    "correlations": {
+        "delivery_days": {
+            "delivery_days": 1.0,
+            "delivery_delay_days": 0.6073,
+            "item_count": -0.0191,
+            "total_item_price": 0.0556,
+            "total_freight_value": 0.1672
+        },
+        "delivery_delay_days": {
+            "delivery_days": 0.6073,
+            "delivery_delay_days": 1.0,
+            "item_count": -0.032,
+            "total_item_price": -0.0136,
+            "total_freight_value": -0.0495
+        },
+        "item_count": {
+            "delivery_days": -0.0191,
+            "delivery_delay_days": -0.032,
+            "item_count": 1.0,
+            "total_item_price": 0.1535,
+            "total_freight_value": 0.4394
+        },
+        "total_item_price": {
+            "delivery_days": 0.0556,
+            "delivery_delay_days": -0.0136,
+            "item_count": 0.1535,
+            "total_item_price": 1.0,
+            "total_freight_value": 0.4112
+        },
+        "total_freight_value": {
+            "delivery_days": 0.1672,
+            "delivery_delay_days": -0.0495,
+            "item_count": 0.4394,
+            "total_item_price": 0.4112,
+            "total_freight_value": 1.0
+        }
+    }
+}
