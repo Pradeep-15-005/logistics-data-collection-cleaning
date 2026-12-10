@@ -1,0 +1,13 @@
+Warehouse,Region,Cost_Per_Unit,Delivery_Days
+A,Region 1,4,1
+A,Region 2,6,2
+A,Region 3,9,3
+A,Region 4,7,4
+B,Region 1,5,2
+B,Region 2,4,1
+B,Region 3,6,2
+B,Region 4,8,3
+C,Region 1,8,3
+C,Region 2,5,2
+C,Region 3,4,1
+C,Region 4,6,2

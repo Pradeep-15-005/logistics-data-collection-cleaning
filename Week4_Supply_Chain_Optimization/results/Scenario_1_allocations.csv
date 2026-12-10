@@ -1,0 +1,7 @@
+Warehouse,Region,Units_Shipped,Cost_Per_Unit,Delivery_Days,Total_Cost
+A,Region 1,120.0,4,1,480.0
+A,Region 2,10.0,6,2,60.0
+B,Region 2,140.0,4,1,560.0
+B,Region 3,80.0,6,2,480.0
+C,Region 3,20.0,4,1,80.0
+C,Region 4,140.0,6,2,840.0
