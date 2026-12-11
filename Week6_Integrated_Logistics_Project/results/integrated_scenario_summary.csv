@@ -1,0 +1,7 @@
+Scenario,Run,Orders,Average Delivery Time,On-Time Delivery (%),Delayed Orders,Operating Cost,Vehicle Availability (%)
+Bad Weather,50.5,1000.0,157.26,62.9,370.97,184433.28,95.01
+Combined Disruptions,50.5,1500.0,199.71,33.7,994.53,315451.98,64.97
+Heavy Traffic,50.5,1000.0,151.1,62.81,371.87,181102.83,95.07
+High Demand,50.5,1500.0,127.16,78.78,318.23,253911.28,95.03
+Limited Vehicles,50.5,1000.0,129.13,60.76,392.38,174757.25,65.08
+Normal Operations,50.5,1000.0,111.08,88.94,110.64,161246.11,95.02
