@@ -1,0 +1,9 @@
+,Total Orders,Total Orders,Average Delivery Time (min),Average Delivery Time (min),On-Time Delivery (%),On-Time Delivery (%),Delayed Orders,Delayed Orders,Total Operating Cost,Total Operating Cost,Vehicle Availability (%),Vehicle Availability (%)
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Scenario,,,,,,,,,,,,
+Bad Weather,1000.0,0.0,157.69,1.71,63.29,1.44,367.12,14.4,185181.31,2554.56,95.03,0.64
+Combined Disruptions,1500.0,0.0,199.91,1.79,34.68,1.06,979.81,15.95,316142.1,3377.51,65.1,1.18
+Heavy Traffic,1000.0,0.0,151.79,2.12,63.2,1.52,367.96,15.23,182047.31,2694.73,95.03,0.7
+High Demand,1500.0,0.0,127.57,1.27,77.46,0.92,338.05,13.85,255121.6,2766.46,94.97,0.56
+Limited Vehicles,1000.0,0.0,129.36,1.58,60.75,1.59,392.5,15.86,175569.72,2380.99,65.05,1.55
+Normal Operations,1000.0,0.0,111.47,1.51,88.69,0.95,113.13,9.51,162093.72,2494.87,94.98,0.65
